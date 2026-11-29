@@ -1,0 +1,82 @@
+@import '@fontsource/cairo/400.css';
+@import '@fontsource/cairo/500.css';
+@import '@fontsource/cairo/600.css';
+@import '@fontsource/cairo/700.css';
+@import '@fontsource/cairo/800.css';
+@import 'material-symbols/outlined.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    background-color: #fff8f4;
+    color: #1f1b17;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100dvh;
+    background-color: #fff8f4;
+    color: #1f1b17;
+    overflow-x: clip;
+  }
+
+  /* Tabular numerals for prices, tables, and analytics */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Material Symbols Outlined base defaults */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Native <dialog> scroll containment (modern-web-guidance: prevent-page-scroll-under-modal-dialog) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(15, 42, 30, 0.48);
+  backdrop-filter: blur(4px);
+}
+
+/* Decorative accessible breadcrumb divider (modern-web-guidance: breadcrumbs) */
+.wf-breadcrumb > ol > li + li::before {
+  content: '/' / '';
+  margin-inline-end: 0.5rem;
+  color: #727974;
+  font-weight: 500;
+}
+
+/* Responsive table container query support */
+.wf-table-region {
+  container-type: inline-size;
+}
+
+/* Subtle custom scrollbars for horizontal navs/tables */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,80 @@
+{
+  "promoBar": {
+    "message": "تسوق من أفضل متاجر الأزياء المعتمدة في مدينتك • استلام مجاني من المتجر أو توصيل حسب كل متجر",
+    "currencyLabel": "العملة: ج.م"
+  },
+  "header": {
+    "searchPlaceholder": "ابحث عن منتجات، أزياء، متاجر...",
+    "allCategories": "جميع الأقسام",
+    "hello": "أهلاً، {{name}}",
+    "guestWelcome": "أهلاً بك",
+    "myAccount": "حسابي",
+    "favorites": "المفضلة",
+    "cart": "السلة",
+    "notifications": "الإشعارات",
+    "categories": {
+      "newArrivals": "وصل حديثاً",
+      "men": "الأزياء الرجالية",
+      "women": "الأزياء النسائية",
+      "kids": "ملابس الأطفال",
+      "abaya": "عبايات وقفاطين",
+      "shoesBags": "أحذية وحقائب",
+      "featuredShops": "أبرز المتاجر",
+      "offers": "العروض والتخفيضات"
+    },
+    "accountMenu": {
+      "dashboard": "لوحة حسابي",
+      "orders": "طلباتي",
+      "returns": "طلبات الاسترجاع",
+      "addresses": "عناويني",
+      "favorites": "المفضلة",
+      "chats": "المحادثات",
+      "notifications": "الإشعارات",
+      "openShop": "افتح متجرك معنا",
+      "merchantDashboard": "لوحة تحكم المتجر",
+      "adminDashboard": "لوحة الإدارة"
+    }
+  },
+  "footer": {
+    "about": "وجهتكم الأولى للأزياء الراقية والمتاجر المعتمدة. تصفح أحدث التشكيلات المحلية بقياسات دقيقة واستلام مرن من المتجر أو توصيل لباب المنزل.",
+    "customerCare": "خدمة العملاء",
+    "trackOrder": "متابعة طلباتي",
+    "fulfillmentInfo": "الاستلام من المتجر والتوصيل",
+    "returnPolicy": "سياسة الاسترجاع حسب المتجر",
+    "myReturns": "طلبات الاسترجاع",
+    "shopsPartners": "المتاجر والشركاء",
+    "joinMerchant": "انضم كتاجر",
+    "merchantPortal": "بوابة التجار",
+    "browseShops": "تصفح المتاجر المعتمدة",
+    "specialOffers": "العروض الحالية",
+    "mobileAppTitle": "تطبيق ورلد فاشن",
+    "mobileAppDesc": "تسوق أسرع وتابع طلباتك ومحادثاتك مع المتاجر عبر تطبيق الهاتف.",
+    "downloadFrom": "متوفر قريباً على",
+    "rights": "© {{year}} WorldFashion. جميع الحقوق محفوظة.",
+    "paymentMethods": {
+      "cod": "الدفع عند الاستلام",
+      "card": "بطاقات بنكية",
+      "paymob": "Paymob"
+    }
+  },
+  "pages": {
+    "home": "الرئيسية",
+    "products": "تصفح المنتجات والبحث",
+    "productDetails": "تفاصيل المنتج",
+    "shops": "تصفح المتاجر",
+    "shopDetails": "صفحة المتجر",
+    "cart": "سلة التسوق",
+    "checkout": "إتمام الطلب",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب جديد",
+    "account": "حسابي",
+    "orders": "طلباتي",
+    "orderDetails": "تفاصيل الطلب",
+    "returns": "طلبات الاسترجاع",
+    "favorites": "المنتجات المفضلة",
+    "addresses": "دفتر العناوين",
+    "chats": "المحادثات مع المتاجر",
+    "notifications": "مركز الإشعارات",
+    "applyShop": "طلب فتح متجر جديد"
+  }
+}

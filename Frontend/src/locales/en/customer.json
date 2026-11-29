@@ -1,0 +1,80 @@
+{
+  "promoBar": {
+    "message": "Shop verified local fashion stores • Free in-store pickup or per-shop delivery",
+    "currencyLabel": "Currency: EGP"
+  },
+  "header": {
+    "searchPlaceholder": "Search products, outfits, shops...",
+    "allCategories": "All Categories",
+    "hello": "Hello, {{name}}",
+    "guestWelcome": "Welcome",
+    "myAccount": "My Account",
+    "favorites": "Favorites",
+    "cart": "Cart",
+    "notifications": "Notifications",
+    "categories": {
+      "newArrivals": "New Arrivals",
+      "men": "Men's Fashion",
+      "women": "Women's Fashion",
+      "kids": "Kids",
+      "abaya": "Abayas & Kaftans",
+      "shoesBags": "Shoes & Bags",
+      "featuredShops": "Featured Shops",
+      "offers": "Offers & Deals"
+    },
+    "accountMenu": {
+      "dashboard": "Account Overview",
+      "orders": "My Orders",
+      "returns": "Returns",
+      "addresses": "Saved Addresses",
+      "favorites": "Favorites",
+      "chats": "Conversations",
+      "notifications": "Notifications",
+      "openShop": "Open a Shop",
+      "merchantDashboard": "Merchant Dashboard",
+      "adminDashboard": "Admin Portal"
+    }
+  },
+  "footer": {
+    "about": "Your premier destination for verified fashion shops. Discover curated local collections with accurate garment measurements and flexible pickup or delivery.",
+    "customerCare": "Customer Care",
+    "trackOrder": "Track My Orders",
+    "fulfillmentInfo": "Store Pickup & Delivery",
+    "returnPolicy": "Per-Shop Return Policies",
+    "myReturns": "Return Requests",
+    "shopsPartners": "Shops & Partners",
+    "joinMerchant": "Apply to Open a Shop",
+    "merchantPortal": "Merchant Portal",
+    "browseShops": "Browse Verified Shops",
+    "specialOffers": "Active Offers",
+    "mobileAppTitle": "WorldFashion App",
+    "mobileAppDesc": "Shop faster and chat directly with shops on our mobile app.",
+    "downloadFrom": "Coming soon on",
+    "rights": "© {{year}} WorldFashion. All rights reserved.",
+    "paymentMethods": {
+      "cod": "Cash on Delivery",
+      "card": "Bank Cards",
+      "paymob": "Paymob"
+    }
+  },
+  "pages": {
+    "home": "Home",
+    "products": "Browse & Search Products",
+    "productDetails": "Product Details",
+    "shops": "Verified Shops",
+    "shopDetails": "Shop Storefront",
+    "cart": "Shopping Cart",
+    "checkout": "Checkout",
+    "login": "Sign In",
+    "register": "Create Account",
+    "account": "Account Dashboard",
+    "orders": "My Orders",
+    "orderDetails": "Order Details",
+    "returns": "Return Requests",
+    "favorites": "Favorites",
+    "addresses": "Saved Addresses",
+    "chats": "Shop Conversations",
+    "notifications": "Notifications",
+    "applyShop": "Merchant Onboarding Application"
+  }
+}

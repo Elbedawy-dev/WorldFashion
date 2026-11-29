@@ -1,0 +1,40 @@
+{
+  "portalSubtitle": "Merchant Portal",
+  "searchPlaceholder": "Search orders or products...",
+  "cairoTime": "Cairo Time",
+  "shopStatus": {
+    "active": "Shop active & accepting orders",
+    "pending": "Pending verification review"
+  },
+  "wallet": {
+    "payableFromPlatform": "Payable from Platform",
+    "platformDebt": "COD Commission Debt",
+    "creditLimit": "Credit Limit"
+  },
+  "menu": {
+    "dashboard": "Dashboard",
+    "orders": "Orders",
+    "products": "Products & Inventory",
+    "offers": "Offers & Coupons",
+    "returns": "Returns",
+    "chat": "Chat",
+    "wallet": "Wallet & Ledger",
+    "reviews": "Reviews",
+    "settings": "Shop Settings"
+  },
+  "pages": {
+    "dashboard": "Merchant Dashboard",
+    "orders": "Sub-Orders Management",
+    "orderDetails": "Sub-Order Details",
+    "products": "Products & Inventory",
+    "productNew": "Add New Product",
+    "productEdit": "Edit Product",
+    "offers": "Offers & Promo Coupons",
+    "returns": "Return Requests",
+    "chat": "Customer Conversations",
+    "wallet": "Wallet & Platform Dues",
+    "reviews": "Shop & Product Reviews",
+    "settings": "Shop Settings & Verification",
+    "onboarding": "Shop Application"
+  }
+}

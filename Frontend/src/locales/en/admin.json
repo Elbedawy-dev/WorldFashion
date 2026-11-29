@@ -1,0 +1,29 @@
+{
+  "portalSubtitle": "Platform Administration",
+  "supportSubtitle": "Support Operations",
+  "readOnlyBadge": "Read-only",
+  "menu": {
+    "overview": "Overview",
+    "shops": "Shops & Applications",
+    "orders": "Sub-Orders",
+    "reports": "Reports & Disputes",
+    "violations": "Violations",
+    "commissions": "Commissions & Credit",
+    "ledger": "Platform Ledger",
+    "users": "Users & Staff",
+    "documentLogs": "Document Access Logs"
+  },
+  "pages": {
+    "overview": "Platform Overview",
+    "shops": "Shops & Verification Applications",
+    "shopDetails": "Shop Details & Documents",
+    "orders": "All Sub-Orders",
+    "orderDetails": "Sub-Order Details",
+    "reports": "Moderation Reports & Disputes",
+    "violations": "Shop Violations",
+    "commissions": "Commissions, Credit Limits & Debts",
+    "ledger": "Append-Only Platform Ledger",
+    "users": "Users & Internal Staff",
+    "documentLogs": "Verification Document Access Audit Log"
+  }
+}
