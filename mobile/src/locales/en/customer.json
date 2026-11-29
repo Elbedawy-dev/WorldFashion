@@ -1,0 +1,19 @@
+{
+  "tabs": {
+    "home": "Home",
+    "categories": "Categories",
+    "cart": "Cart",
+    "orders": "Orders",
+    "account": "Account"
+  },
+  "placeholders": {
+    "foundationReady": "Foundation ready — feature screen will be built in the next phase",
+    "browseShops": "Explore modern fashion and shops",
+    "accountActions": "Protected Account Actions",
+    "myProfile": "Personal Details",
+    "addresses": "Saved Addresses",
+    "favorites": "Favorites",
+    "chats": "Shop Chats",
+    "checkout": "Checkout"
+  }
+}

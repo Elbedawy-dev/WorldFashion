@@ -1,0 +1,17 @@
+{
+  "tabs": {
+    "dashboard": "الرئيسية",
+    "orders": "الطلبات",
+    "products": "المنتجات",
+    "wallet": "المحفظة",
+    "settings": "الإعدادات"
+  },
+  "wallet": {
+    "platformPayable": "مستحقاتك من المنصة",
+    "currentDebt": "مديونية العمولات الحالية",
+    "creditLimit": "الحد الائتماني"
+  },
+  "placeholders": {
+    "foundationReady": "لوحة المتجر التأسيسية جاهزة — سيتم بناء شاشات التاجر في المرحلة القادمة"
+  }
+}

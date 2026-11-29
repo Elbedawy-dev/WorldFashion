@@ -1,0 +1,17 @@
+{
+  "tabs": {
+    "dashboard": "Dashboard",
+    "orders": "Orders",
+    "products": "Products",
+    "wallet": "Wallet",
+    "settings": "Settings"
+  },
+  "wallet": {
+    "platformPayable": "Payable from Platform",
+    "currentDebt": "Current Commission Debt",
+    "creditLimit": "Credit Limit"
+  },
+  "placeholders": {
+    "foundationReady": "Merchant foundation ready — merchant screens will be built in the next phase"
+  }
+}
